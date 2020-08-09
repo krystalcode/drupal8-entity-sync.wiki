@@ -1,7 +1,7 @@
 ## List of contents
 
 * Tutorial
-* Entity settings
+* Local entity settings
 * Remote resource settings
 * Operations
 * Field mapping
