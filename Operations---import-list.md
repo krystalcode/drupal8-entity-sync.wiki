@@ -17,7 +17,7 @@ Optional, boolean
 
 Currently not implemented; will be used to indicate whether existing entities will be updated when the entity mapping determines that there is a local entity corresponding to an incoming remote entity. When set to `false` no existing entities will be updated and that will result in no action to be taken for incoming entities that do have a corresponding local entity.
 
-## `state`
+### `state`
 Optional, mapping
 
 The Entity Synchronization module supports the concept of state management. That is, a provider (most commonly the Entity Synchronization module itself) is managing operations. For importing lists, state management constitutes of the following.
