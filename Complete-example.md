@@ -1,6 +1,7 @@
 This is a synchronization configuration that will synchronize users between a Drupal site and a remote resource.
 
 ```
+# entity_sync.sync.user.yml
 id: user
 local_entity:
   type_id: user
