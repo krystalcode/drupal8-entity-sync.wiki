@@ -1,0 +1,3 @@
+A client that implements the interface defined at `entity_sync/src/Client/ClientInterface.php` is needed so that the Entity Synchronization module knows how to communicate with the remote resource defined in a synchronization configuration file. The client is responsible for fetching a list of entities from the remote, fetching an individual entity, and exporting a local entity to the remote.
+
+After implementing a client, it should be defined as a Drupal service and used in the synchronization configuration as shown in the documentation and examples for the `remote_resource` section.
