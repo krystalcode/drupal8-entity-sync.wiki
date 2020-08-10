@@ -31,6 +31,7 @@ This example is part of a synchronization that imports/exports users.
 # Optional informational properties that currently do not have any effect.
 provider_id: external_erp
 name: User
+# Supported properties.
 id_field: userId
 changed_field:
   name: lastUpdated
