@@ -5,7 +5,7 @@ The operation for importing an individual entity is defined under the operations
 ### `status`
 Required, boolean
 
-When set to `false` no list imports will be executed.
+When set to `false` no individual entity imports will be executed.
 
 ### `create_entities`
 Optional, boolean
