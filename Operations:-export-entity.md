@@ -26,7 +26,7 @@ Whether or not to queue the export; currently, only queued exports are supported
 
 When the `export_entity` operation is enabled, the Entity Synchronization module will detect when an entity that matches the `local_entity` type ID and bundle settings of the synchronization is created or updated. In that case, it will queue an export of the entity which will be picked up upon next cron run.
 * If no fields defined in the field mapping of the synchronization have been updated, the entity will not be exported.
-* If the remote changed field is one of the updated fields, we must be saving the entity as part of an import and the export will be canceled.
+* If the remote changed field is one of the updated fields, we must be saving the entity as part of an import and the export will not proceed.
 
 To export an entity outside of the queued exports managed by the Entity Synchronization module, use the export entity manager.
 
@@ -39,13 +39,14 @@ $export_manager->exportLocalEntity('user', $user);
 
 ## Examples
 
-This is part of a synchronization that allows importing individual users from a remote resource.
+This is part of a synchronization that exports created or updated users to a remote resource.
 
 ```
 # entity_sync.sync.user.yml
 operations:
-  import_entity:
+  export_entity:
     status: true
     create_entities: true
-    update_entities: true # false would currently have no effect.
+    update_entities: true
+    queue: true
 ```
