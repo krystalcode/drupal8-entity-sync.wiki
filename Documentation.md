@@ -1,6 +1,6 @@
 ## List of contents
 
-* Tutorial
+* [Complete example](https://github.com/krystalcode/drupal8-entity-sync/wiki/Complete-example)
 * [Local entity settings](https://github.com/krystalcode/drupal8-entity-sync/wiki/Local-entity-settings)
 * [Remote resource settings](https://github.com/krystalcode/drupal8-entity-sync/wiki/Remote-resource-settings)
 * [Operations - import list](https://github.com/krystalcode/drupal8-entity-sync/wiki/Operations:-import-list)
