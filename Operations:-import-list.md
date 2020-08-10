@@ -32,6 +32,21 @@ The following sub-properties should currently be passed via context for imports 
 * `fallback_start_time`: when a managed import runs, it continues where the last import stopped. If that information is not available (e.g. on the first import) this setting defines the starting time (in Unix-timestamp format) that will be requested from the remote resource.
 * `max_interval`: the maximum interval in seconds that of the time period that defines the entities that will be requested from the remote resource i.e. entities created or updated within that time period.
 
+## Features
+
+Currently, no list imports is not automatically scheduled by the Entity Synchronization module. It is required to schedule the imports in a custom module via `hook_cron`, or ideally by a Ultimate Cron job configuration file.
+
+The following function can be called either in `hook_cron` or as the callback in a Ultimate Cron job to run the list imports. For options that can be passed on to the import entity manager, see `entity_sync\src\Import\ManagerInterface.php`.
+
+```
+/**
+ * Runs the `import_list` operation for the `user` synchronization.
+ */
+function my_module_entity_sync___user() {
+  \Drupal::service('entity_sync.import.manager')->importRemoteList('user');
+}
+```
+
 ## Examples
 
 This is part of a synchronization that imports a list of recently created or updated users from a remote resource.
