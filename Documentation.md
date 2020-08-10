@@ -7,3 +7,4 @@
 * [Operations - import entity](https://github.com/krystalcode/drupal8-entity-sync/wiki/Operations:-import-entity)
 * [Operations - export entity](https://github.com/krystalcode/drupal8-entity-sync/wiki/Operations:-export-entity)
 * [Field mapping](https://github.com/krystalcode/drupal8-entity-sync/wiki/Field-mapping)
+* [Remote client](https://github.com/krystalcode/drupal8-entity-sync/wiki/Remote-client)
