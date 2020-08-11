@@ -58,7 +58,8 @@ This example is part of a synchronization that imports/exports content items of 
 ```
 # entity_sync.sync.node__article.yml
 local_entity:
-  type_id: user
+  type_id: node
+  bundle: article
   remote_id_field: sync_remote_id
   remote_changed_field: sync_remote_changed
 ```
