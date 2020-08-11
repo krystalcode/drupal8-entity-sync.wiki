@@ -24,8 +24,7 @@ Currently, defining the `import_entity` operation for a synchronization will not
 ```
 # Import the remote user that corresponds to the local user with ID `12`.
 $user = \Drupal::service('entity_type.manager')->getStorage('user')->load(12);
-$import_manager = \Drupal::service('entity_sync.import.manager');
-$import_manager->importLocalEntity('user', $user);
+\Drupal::service('entity_sync.import.manager')->importLocalEntity('user', $user);
 ```
 
 The Entity Synchronization module provides a base form at (`entity_sync/src/Form/ImportBase.php`) that can be extended to provide a button that triggers an import of the corresponding remote entity. It can be used in combination with a block that is placed on the entity's view page. It is planned to have the Entity Synchronization module automatically provide such forms/blocks based on configuration, but currently custom code is required.
