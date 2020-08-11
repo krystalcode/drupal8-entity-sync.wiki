@@ -1,0 +1,1 @@
+A list of issues with Major priority can be found on the [Drupal.org issue queue](https://www.drupal.org/project/issues/entity_sync?text=&status=Open&priorities=300&categories=All&version=All&component=All).
