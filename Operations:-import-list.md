@@ -34,7 +34,7 @@ The following sub-properties should currently be passed via context for imports 
 
 ## Features
 
-Currently, no list imports is not automatically scheduled by the Entity Synchronization module. It is required to schedule the imports in a custom module via `hook_cron`, or ideally by a Ultimate Cron job configuration file.
+Currently, list imports are not automatically scheduled by the Entity Synchronization module. It is required to schedule the imports in a custom module via `hook_cron`, or ideally by a Ultimate Cron job configuration file.
 
 The following function can be called either in `hook_cron` or as the callback in a Ultimate Cron job to run the list imports. For options that can be passed on to the import entity manager, see `entity_sync\src\Import\ManagerInterface.php`.
 
