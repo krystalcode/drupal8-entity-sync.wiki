@@ -33,8 +33,7 @@ To export an entity outside of the queued exports managed by the Entity Synchron
 ```
 # Export the local user with ID `12`.
 $user = \Drupal::service('entity_type.manager')->getStorage('user')->load(12);
-$export_manager = \Drupal::service('entity_sync.export.entity_manager');
-$export_manager->exportLocalEntity('user', $user);
+\Drupal::service('entity_sync.export.entity_manager')->exportLocalEntity('user', $user);
 ```
 
 ## Examples
