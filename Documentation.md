@@ -9,3 +9,4 @@
 * [Field mapping](https://github.com/krystalcode/drupal8-entity-sync/wiki/Field-mapping)
 * [Remote client](https://github.com/krystalcode/drupal8-entity-sync/wiki/Remote-client)
 * [Events](https://github.com/krystalcode/drupal8-entity-sync/wiki/Events)
+* [Priority issues](https://github.com/krystalcode/drupal8-entity-sync/wiki/Priority-issues)
